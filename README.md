@@ -1,4 +1,5 @@
 # Mirsad
+مِرصد — مبادرة تقنية خاصة لعبدالإله الديلمي لمتابعة شركات تقنية الإنشاءات ومتابعاتها، سجلاتها خاصة ولا تُنشر.
 
 Owner: Abdulilah Al-Dailami, Riyadh, Saudi Arabia.
 Mirsad is private and personal. Its link is not shared publicly and its records are never published.
