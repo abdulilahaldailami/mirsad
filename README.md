@@ -2,7 +2,7 @@
 مِرصد — مبادرة تقنية خاصة لعبدالإله الديلمي لمتابعة شركات تقنية الإنشاءات ومتابعاتها، سجلاتها خاصة ولا تُنشر.
 
 Owner: Abdulilah Al-Dailami, Riyadh, Saudi Arabia.
-Mirsad is private and personal. Its link is not shared publicly and its records are never published.
+Mirsad is private and personal. Its public link is published in this repository's About section: https://abdulilah-dailami.floot.app — while its records are never published.
 
 ## Definition
 
@@ -29,11 +29,11 @@ A private technical initiative in personal use by its owner. It is not a public 
 
 ## What can be shared publicly
 
-- Only this general definition: that Mirsad exists as a private initiative for tracking construction-technology companies and their follow-ups.
-- No link, no screenshots of records, no company names from its records.
+- This general definition — that Mirsad exists as a private initiative for tracking construction-technology companies and their follow-ups — and the public link published in this repository's About section: https://abdulilah-dailami.floot.app
+- Beyond the public link published in this repository's About section, no screenshots of records and no company names from its records.
 
 ## What stays private
 
-- The link itself and access to the initiative.
+- Access to the initiative beyond the public link published in this repository's About section.
 - All records: company names, contacts, conversations, dates and next steps.
 - Any screenshot or export of its data.
